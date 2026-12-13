@@ -5,4 +5,6 @@ module cl.cleanexpress.cleanexpress {
 
     opens cl.cleanexpress to javafx.fxml;
     exports cl.cleanexpress;
+    exports cl.cleanexpress.controller;
+    opens cl.cleanexpress.controller to javafx.fxml;
 }

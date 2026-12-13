@@ -24,7 +24,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane prefHeight="680.0" prefWidth="1120.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.cleanexpress.HelloController">
+<BorderPane prefHeight="680.0" prefWidth="1120.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.cleanexpress.controller.ApplicationController">
     <top>
         <HBox alignment="CENTER_LEFT" spacing="12.0" style="-fx-background-color: #2c3e50; -fx-padding: 12 20 12 20;">
             <children>
@@ -204,6 +204,7 @@
                                 <TableColumn fx:id="colTipo" prefWidth="125.0" text="Tipo" />
                                 <TableColumn fx:id="colCosto" prefWidth="105.0" text="Costo" />
                                 <TableColumn fx:id="colEstado" prefWidth="135.0" text="Estado" />
+                                <TableColumn fx:id="colAcciones" prefWidth="85.0" text="Acciones" />
                             </columns>
                         </TableView>
                         <HBox spacing="10.0">
