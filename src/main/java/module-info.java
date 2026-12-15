@@ -7,4 +7,5 @@ module cl.cleanexpress.cleanexpress {
     exports cl.cleanexpress;
     exports cl.cleanexpress.controller;
     opens cl.cleanexpress.controller to javafx.fxml;
+    opens cl.cleanexpress.model to javafx.base;
 }

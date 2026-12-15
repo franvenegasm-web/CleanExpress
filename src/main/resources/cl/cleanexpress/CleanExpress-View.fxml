@@ -193,7 +193,7 @@
                         <HBox alignment="CENTER_LEFT" spacing="10.0">
                             <children>
                                 <Label text="Filtrar:" />
-                                <TextField fx:id="txtBuscarOrden" promptText="Buscar por ORD- o RUT..." HBox.hgrow="ALWAYS" />
+                                <TextField fx:id="txtBuscarOrden" promptText="Buscar por ORD-, Cliente o RUT..." HBox.hgrow="ALWAYS" />
                                 <ComboBox fx:id="cmbFiltroEstado" prefWidth="160.0" promptText="Todos los estados" />
                             </children>
                         </HBox>

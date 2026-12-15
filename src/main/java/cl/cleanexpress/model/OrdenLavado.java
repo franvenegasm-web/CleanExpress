@@ -63,6 +63,12 @@ public abstract class OrdenLavado {
         this.nivelSuciedad = nivelSuciedad;
     }
 
+    public void setEstado(EstadoOrden estado) {
+        if (estado != null) {
+            this.estado = estado;
+        }
+    }
+
     public EstadoOrden getEstado() {
         return estado;
     }
